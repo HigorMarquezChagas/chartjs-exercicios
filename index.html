@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercícios Chart.js</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Exercícios Chart.js</h1>
+
+  <div class="grafico">
+    <h2>1. Barras simples</h2>
+    <canvas id="chart1"></canvas>
+  </div>
+
+  <div class="grafico">
+    <h2>2. Doughnut</h2>
+    <canvas id="chart2"></canvas>
+  </div>
+
+  <div class="grafico">
+    <h2>3. Linha com preenchimento</h2>
+    <canvas id="chart3"></canvas>
+  </div>
+
+  <div class="grafico">
+    <h2>4. Barras horizontais</h2>
+    <canvas id="chart4"></canvas>
+  </div>
+
+  <div class="grafico">
+    <h2>5. Barras empilhadas</h2>
+    <canvas id="chart5"></canvas>
+  </div>
+
+  <div class="grafico">
+    <h2>6. Múltiplas linhas</h2>
+    <canvas id="chart6"></canvas>
+  </div>
+
+  <div class="grafico">
+    <h2>7. Destruir e recriar</h2>
+
+    <button onclick="criarBarra()">Barras</button>
+    <button onclick="criarRosca()">Rosca</button>
+
+    <canvas id="chart7"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
